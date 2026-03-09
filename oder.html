@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Website</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>emailjs.init("YOUR_USER_ID");</script>
+</head>
+<body>
+<h1>Request a Website</h1>
+<form class="order-form" enctype="multipart/form-data">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email" required>
+<input type="text" placeholder="Business Name" required>
+<select required>
+<option>Business Website</option>
+<option>E-commerce Website</option>
+<option>Advertising Website</option>
+</select>
+<textarea placeholder="Describe your website" required></textarea>
+<input type="file" id="projectFile" accept=".zip,.jpg,.png,.pdf">
+<button type="button" onclick="payAndSubmit()">Pay & Submit Project</button>
+</form>
+</body>
+</html>
